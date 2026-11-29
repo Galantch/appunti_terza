@@ -27,4 +27,5 @@ int main(){
         bernoulli += accumulatore;
     }
     cout << "Il numero di Bernoulli relativo e' "<< bernoulli;
+    return 0;
 }
